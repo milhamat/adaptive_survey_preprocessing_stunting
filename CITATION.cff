@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Data-Profile-Guided Preprocessing and Question-Level Embedded Feature Selection for Heterogeneous Health Surveys: Child Stunting and Household Stunting-Risk Prediction (code)"
+type: software
+license: MIT
+authors:
+  - given-names: Nimatul
+    family-names: Mamuriyah
+    affiliation: "Universitas Dian Nuswantoro"
+  - given-names: Edi
+    family-names: Noersasongko
+    affiliation: "Universitas Dian Nuswantoro"
+  - family-names: Purwanto
+    affiliation: "Universitas Dian Nuswantoro"
+  - given-names: Sri
+    family-names: Winarno
+    affiliation: "Universitas Dian Nuswantoro"
+  - given-names: Muhammad Ilham
+    family-names: AT
+preferred-citation:
+  type: article
+  title: "Data-Profile-Guided Preprocessing and Question-Level Embedded Feature Selection for Heterogeneous Health Surveys: Child Stunting and Household Stunting-Risk Prediction"
+  journal: "Journal of Applied Data Sciences"
+  year: 2026
+  notes: "Manuscript #1704, under review"
+  authors:
+    - given-names: Nimatul
+      family-names: Mamuriyah
+    - given-names: Edi
+      family-names: Noersasongko
+    - family-names: Purwanto
+    - given-names: Sri
+      family-names: Winarno
+    - given-names: Muhammad Ilham
+      family-names: AT

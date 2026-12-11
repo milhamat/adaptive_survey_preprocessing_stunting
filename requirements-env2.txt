@@ -1,0 +1,10 @@
+# Environment 2 (BDHS analyses and sensitivity analyses; Python 3.9)
+pandas==2.2.3
+numpy==2.0.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+scipy
+matplotlib
+pyreadstat
+psutil
+ipykernel
